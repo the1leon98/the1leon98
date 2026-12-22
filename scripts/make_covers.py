@@ -111,8 +111,79 @@ def osint() -> str:
                  "Cover: OSINT Recon Tool – automated OSINT research with AI risk analysis")
 
 
+def nexus_fs() -> str:
+    red = "#d93235"
+    ox, oy = 700, 110
+    art = [panel(ox, oy, 500, 420)]
+    art.append(f'<rect x="{ox + 20}" y="{oy + 16}" width="18" height="16" rx="4" fill="{red}"/>')
+    art.append(f'<text x="{ox + 48}" y="{oy + 30}" class="mt">Projects (D:)</text>')
+    art.append(f'<path d="M{ox} {oy + 48}h500" stroke="{BORDER}" stroke-width="2"/>')
+    # folder cards
+    for i, (name, color) in enumerate([("Logos", "#4a6fb5"), ("Photos", "#a8434a"), ("Print", "#a3852f"), ("Web", "#3d8a55")]):
+        x, y = ox + 24 + i * 115, oy + 68
+        art.append(panel(x, y, 107, 112))
+        art.append(f'<path d="M{x + 28} {y + 28}a6 6 0 0 1 6-6h14l7 8h18a6 6 0 0 1 6 6v26a6 6 0 0 1-6 6h-39a6 6 0 0 1-6-6z" fill="{color}"/>')
+        art.append(f'<text x="{x + 53.5}" y="{y + 95}" text-anchor="middle" class="m">{name}</text>')
+    # file list, one change waiting for approval
+    for i, (name, size) in enumerate([("guidelines.docx", "2.4 MB"), ("copy-deck.docx", ""), ("tokens.json", "12 KB")]):
+        y = oy + 218 + i * 38
+        art.append(f'<text x="{ox + 28}" y="{y}" class="mt">{name}</text>')
+        art.append(f'<text x="{ox + 472}" y="{y}" text-anchor="end" class="m">{size}</text>')
+        art.append(f'<path d="M{ox + 24} {y + 14}h452" stroke="{BORDER}"/>')
+    art.append(f'<rect x="{ox + 316}" y="{oy + 238}" width="160" height="27" rx="8" fill="{red}" fill-opacity=".18"/>')
+    art.append(f'<circle cx="{ox + 332}" cy="{oy + 251.5}" r="5" fill="{red}"/><text x="{ox + 344}" y="{oy + 257}" class="mt">needs review</text>')
+    # approval bar
+    art.append(panel(ox + 24, oy + 328, 452, 68))
+    art.append(f'<text x="{ox + 44}" y="{oy + 368}" class="mt">Agent proposes edit</text>')
+    art.append(f'<text x="{ox + 306}" y="{oy + 368}" text-anchor="middle" class="m">Reject</text>')
+    art.append(f'<rect x="{ox + 350}" y="{oy + 344}" width="110" height="36" rx="8" fill="{red}"/>')
+    art.append(f'<text x="{ox + 405}" y="{oy + 368}" text-anchor="middle" class="mt">Approve</text>')
+    return frame("NEXUS FS", ("Windows 11 file manager", "for humans and AI agents"),
+                 ["Rust", "Tauri 2", "React", "MCP"], "".join(art),
+                 "Cover: NEXUS FS – Windows 11 file manager for humans and AI agents")
+
+
+def ai_deck() -> str:
+    teal = "#2f7f86"
+    ox, oy = 730, 70
+    art = []
+    # handheld: lid, hinge, base
+    art.append(f'<rect x="{ox}" y="{oy}" width="440" height="242" rx="22" fill="{PANEL}" stroke="{teal}" stroke-width="5"/>')
+    art.append(f'<rect x="{ox}" y="{oy + 258}" width="440" height="242" rx="22" fill="{PANEL}" stroke="{teal}" stroke-width="5"/>')
+    art.append(f'<rect x="{ox + 60}" y="{oy + 238}" width="320" height="24" rx="6" fill="{teal}"/>')
+    # top screen: usage limits
+    art.append(f'<rect x="{ox + 50}" y="{oy + 22}" width="340" height="196" rx="6" fill="{BG}"/>')
+    for i, (label, v) in enumerate([("5 HOURS", 42), ("WEEK", 63)]):
+        cx, cy, r = ox + 135 + i * 170, oy + 92, 42
+        circ = 2 * 3.14159 * r
+        art.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{BORDER}" stroke-width="10"/>')
+        art.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{ACCENT}" stroke-width="10" '
+                   f'stroke-dasharray="{circ * v / 100:.1f} {circ:.1f}" transform="rotate(-90 {cx} {cy})"/>')
+        art.append(f'<text x="{cx}" y="{cy + 6}" text-anchor="middle" class="mt">{v}%</text>')
+        art.append(f'<text x="{cx}" y="{cy + 72}" text-anchor="middle" class="k">{label}</text>')
+    art.append(f'<rect x="{ox + 70}" y="{oy + 188}" width="300" height="8" rx="4" fill="{BORDER}"/><rect x="{ox + 70}" y="{oy + 188}" width="205" height="8" rx="4" fill="{TEXT}"/>')
+    # bottom touch screen: answer a question
+    art.append(f'<rect x="{ox + 95}" y="{oy + 282}" width="250" height="188" rx="6" fill="{BG}"/>')
+    art.append(f'<text x="{ox + 111}" y="{oy + 316}" class="mt" style="fill:{ACCENT}">Claude asks</text>')
+    art.append(f'<text x="{ox + 111}" y="{oy + 346}" class="m">Tests pass. Go on?</text>')
+    for i, (label, fill, ink) in enumerate([("Yes", ACCENT, BG), ("OK", TEXT, BG), ("No", BORDER, TEXT)]):
+        x = ox + 109 + i * 76
+        art.append(f'<rect x="{x}" y="{oy + 372}" width="70" height="40" rx="6" fill="{fill}"/>'
+                   f'<text x="{x + 35}" y="{oy + 398}" text-anchor="middle" class="mt" style="fill:{ink}">{label}</text>')
+    art.append(f'<text x="{ox + 220}" y="{oy + 446}" text-anchor="middle" class="m">commit · push · merge</text>')
+    # controls
+    art.append(f'<circle cx="{ox + 48}" cy="{oy + 326}" r="24" fill="{BORDER}"/>')
+    art.append(f'<path d="M{ox + 40} {oy + 382}h16v16h16v16h-16v16h-16v-16h-16v-16h16z" fill="{BORDER}"/>')
+    for dx, dy in ((0, -22), (22, 0), (0, 22), (-22, 0)):
+        art.append(f'<circle cx="{ox + 392 + dx}" cy="{oy + 350 + dy}" r="11" fill="{BORDER}"/>')
+    return frame("3DS AI Deck", ("Handheld status monitor and", "touch remote for Claude Code"),
+                 ["C", "Python", "FastAPI"], "".join(art),
+                 "Cover: 3DS AI Deck – handheld status monitor and touch remote for Claude Code")
+
+
 if __name__ == "__main__":
-    for name, build in (("cover-homelab-imperium", homelab), ("cover-osint-recon-tool", osint)):
+    for name, build in (("cover-nexus-fs", nexus_fs), ("cover-3ds-ai-deck", ai_deck),
+                        ("cover-homelab-imperium", homelab), ("cover-osint-recon-tool", osint)):
         with open(f"assets/{name}.svg", "w", encoding="utf-8") as f:
             f.write(build())
         print("wrote", f"assets/{name}.svg")

@@ -64,33 +64,34 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/the1leon98/Homelab-Imperium">
-        <img src="./assets/cover-homelab-imperium.svg" width="100%" alt="Cover: Homelab-Imperium – self-hosted HomeOS dashboard" />
+      <a href="https://github.com/the1leon98/nexus-fs">
+        <img src="./assets/cover-nexus-fs.svg" width="100%" alt="Cover: NEXUS FS – Windows 11 file manager for humans and AI agents" />
       </a>
-      <h3>Homelab-Imperium</h3>
-      <p>Self-hosted HomeOS dashboard for headless Ubuntu Server machines, with a FastAPI backend for containers, system metrics and files.</p>
+      <h3>NEXUS FS</h3>
+      <p>File manager for Windows 11 with one Rust core for people and AI agents. Agents connect via MCP, their changes wait for approval, and every change can be undone.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-30363d?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/FastAPI-30363d?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Docker-30363d?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/Rust-30363d?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+        <img src="https://img.shields.io/badge/Tauri_2-30363d?style=flat-square&logo=tauri&logoColor=white" alt="Tauri 2" />
+        <img src="https://img.shields.io/badge/React-30363d?style=flat-square&logo=react&logoColor=white" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-30363d?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
       </p>
-      <a href="https://github.com/the1leon98/Homelab-Imperium">
-        <img src="https://img.shields.io/badge/View_Repository-ff8c42?style=for-the-badge&logo=github&logoColor=white" alt="View repository: Homelab-Imperium" />
+      <a href="https://github.com/the1leon98/nexus-fs">
+        <img src="https://img.shields.io/badge/View_Repository-ff8c42?style=for-the-badge&logo=github&logoColor=white" alt="View repository: NEXUS FS" />
       </a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/the1leon98/osint-recon-tool-bbw">
-        <img src="./assets/cover-osint-recon-tool.svg" width="100%" alt="Cover: OSINT Recon Tool – automated OSINT research with AI risk analysis" />
+      <a href="https://github.com/the1leon98/3ds-ai-deck">
+        <img src="./assets/cover-3ds-ai-deck.svg" width="100%" alt="Cover: 3DS AI Deck – handheld status monitor and touch remote for Claude Code" />
       </a>
-      <h3>OSINT Recon Tool</h3>
-      <p>Automated OSINT research: checks usernames across platforms, runs an AI-based risk analysis and generates a printable HTML/PDF security report.</p>
+      <h3>3DS AI Deck</h3>
+      <p>Turns a homebrew-enabled Nintendo 3DS into a status monitor and touch remote for Claude Code: check usage limits, answer prompts and trigger Git actions. Tested in an emulator so far.</p>
       <p>
+        <img src="https://img.shields.io/badge/C-30363d?style=flat-square&logo=c&logoColor=white" alt="C" />
         <img src="https://img.shields.io/badge/Python-30363d?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Rich_CLI-30363d?style=flat-square&logo=gnubash&logoColor=white" alt="Rich CLI" />
-        <img src="https://img.shields.io/badge/HTML%2FCSS-30363d?style=flat-square&logo=html5&logoColor=white" alt="HTML/CSS" />
+        <img src="https://img.shields.io/badge/FastAPI-30363d?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
       </p>
-      <a href="https://github.com/the1leon98/osint-recon-tool-bbw">
-        <img src="https://img.shields.io/badge/View_Repository-ff8c42?style=for-the-badge&logo=github&logoColor=white" alt="View repository: OSINT Recon Tool" />
+      <a href="https://github.com/the1leon98/3ds-ai-deck">
+        <img src="https://img.shields.io/badge/View_Repository-ff8c42?style=for-the-badge&logo=github&logoColor=white" alt="View repository: 3DS AI Deck" />
       </a>
     </td>
   </tr>
