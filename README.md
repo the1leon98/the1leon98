@@ -2,7 +2,7 @@
   Profile README of the1leon98
   - Banner:  custom GIF (GitHub user-attachments)
   - Header:  assets/header.svg  (hand-built, pure SVG + CSS – edit via scripts/make_header.py)
-  - Covers:  assets/cover-*.svg (project covers – edit via scripts/make_covers.py)
+  - Projects: assets/project-* (NEXUS FS: app screenshot, 3DS AI Deck: 3D render, both from the project repos)
   - Stats:   profile/*.svg      (regenerated daily by .github/workflows/profile-cards.yml)
 -->
 
@@ -36,15 +36,38 @@
     <td><b>Languages</b></td>
     <td>
       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/Rust-B7410E?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
       <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/C-5C6BC0?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
       <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
     </td>
   </tr>
   <tr>
-    <td><b>Frameworks &amp; tools</b></td>
+    <td><b>Frontend &amp; desktop</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-0B7FA8?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend &amp; data</b></td>
     <td>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Testing &amp; tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest" />
+      <img src="https://img.shields.io/badge/Vitest-4E7A1E?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
       <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
       <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
     </td>
@@ -65,7 +88,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/the1leon98/nexus-fs">
-        <img src="./assets/cover-nexus-fs.svg" width="100%" alt="Cover: NEXUS FS – Windows 11 file manager for humans and AI agents" />
+        <img src="./assets/project-nexus-fs.png" width="100%" alt="Screenshot of NEXUS FS: explorer view with folder cards, file list and details panel" />
       </a>
       <h3>NEXUS FS</h3>
       <p>File manager for Windows 11 with one Rust core for people and AI agents. Agents connect via MCP, their changes wait for approval, and every change can be undone.</p>
@@ -81,7 +104,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/the1leon98/3ds-ai-deck">
-        <img src="./assets/cover-3ds-ai-deck.svg" width="100%" alt="Cover: 3DS AI Deck – handheld status monitor and touch remote for Claude Code" />
+        <img src="./assets/project-3ds-ai-deck.jpg" width="100%" alt="3D render of a Nintendo 3DS running the AI Deck app: usage limits on top, a question from Claude with touch buttons below" />
       </a>
       <h3>3DS AI Deck</h3>
       <p>Turns a homebrew-enabled Nintendo 3DS into a status monitor and touch remote for Claude Code: check usage limits, answer prompts and trigger Git actions. Tested in an emulator so far.</p>
